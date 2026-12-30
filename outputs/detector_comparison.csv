@@ -1,0 +1,5 @@
+detector,precision,recall,f1,roc_auc,pr_auc
+IsolationForest,0.9412,1.0,0.9697,1.0,1.0
+LocalOutlierFactor,0.5246,1.0,0.6882,1.0,1.0
+OneClassSVM,0.4,1.0,0.5714,1.0,1.0
+EllipticEnvelope,0.9143,1.0,0.9552,1.0,0.9991

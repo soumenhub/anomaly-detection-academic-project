@@ -1,0 +1,42 @@
+{
+  "dataset_shape": [
+    3005,
+    10
+  ],
+  "anomaly_rate": 0.0349,
+  "best_detector_by_pr_auc": "IsolationForest",
+  "detectors": [
+    {
+      "detector": "IsolationForest",
+      "precision": 0.9412,
+      "recall": 1.0,
+      "f1": 0.9697,
+      "roc_auc": 1.0,
+      "pr_auc": 1.0
+    },
+    {
+      "detector": "LocalOutlierFactor",
+      "precision": 0.5246,
+      "recall": 1.0,
+      "f1": 0.6882,
+      "roc_auc": 1.0,
+      "pr_auc": 1.0
+    },
+    {
+      "detector": "OneClassSVM",
+      "precision": 0.4,
+      "recall": 1.0,
+      "f1": 0.5714,
+      "roc_auc": 1.0,
+      "pr_auc": 1.0
+    },
+    {
+      "detector": "EllipticEnvelope",
+      "precision": 0.9143,
+      "recall": 1.0,
+      "f1": 0.9552,
+      "roc_auc": 1.0,
+      "pr_auc": 0.9991
+    }
+  ]
+}
